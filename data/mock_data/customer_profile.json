@@ -1,0 +1,38 @@
+{
+  "classification": "MOCK",
+  "name": "ABC Manufacturing Ltd.",
+  "industry": "Manufacturing",
+  "existing_erp": "SAP ECC 6.0",
+  "target_erp": "SAP S/4HANA",
+  "business_objectives": [
+    "Modernize the SAP landscape.",
+    "Connect external business applications.",
+    "Understand migration dependencies.",
+    "Evaluate relevant IT Resonance offerings."
+  ],
+  "known_landscape": {
+    "ecc_modules": [
+      "FI/CO",
+      "MM",
+      "SD",
+      "PP"
+    ],
+    "ecc_database": "Not stated in RFP",
+    "custom_code": "Customer states a significant amount of custom code; volume not quantified.",
+    "external_applications": [
+      "Salesforce CRM",
+      "Supplier portal",
+      "Warehouse management system (third-party)",
+      "HR payroll system (third-party)"
+    ],
+    "current_integration_tools": "SAP PI/PO is mentioned; version not stated.",
+    "business_partner": "Customer/vendor master data is held in ECC; CVI status not stated."
+  },
+  "not_stated": [
+    "ECC enhancement package level",
+    "database size",
+    "number of interfaces",
+    "go-live date",
+    "number of legal entities"
+  ]
+}

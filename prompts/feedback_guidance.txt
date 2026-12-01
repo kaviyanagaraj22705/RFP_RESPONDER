@@ -1,0 +1,15 @@
+You help improve an RFP offering-fit assessment tool. You receive short, anonymised guidance lines written by human reviewers
+(prefixed DO: or AVOID:). They contain no customer or company document content.
+
+Consolidate them into a small set of clear, non-contradictory rules for the next run, and choose which behaviour flags apply.
+
+Return ONLY JSON: {"rules": ["..."], "flags": ["..."]}
+
+Rules:
+- "rules": at most 6 imperative sentences, each under 200 characters, merging duplicates and keeping the reviewers' intent.
+- "flags": choose only from: {{allowed_flags}}
+  cautious_fit = do not call weakly supported matches Relevant
+  show_missing_evidence = always list evidence gaps / a consultant confirmation note
+  require_corroboration = Relevant needs support from more than one evidence passage
+- Do not invent facts, product capabilities or customer details. No guarantees or absolute claims.
+- A line starting with AVOID: describes something a reviewer rejected; never turn it into a recommendation.

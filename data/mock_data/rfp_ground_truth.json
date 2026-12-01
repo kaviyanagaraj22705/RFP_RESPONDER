@@ -1,0 +1,404 @@
+[
+  {
+    "requirement_id": "RFP-001",
+    "section": "Integration",
+    "text": "The Bidder shall propose an integration architecture based on SAP Integration Suite to connect SAP ECC and S/4HANA with external applications.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-002",
+    "section": "Integration",
+    "text": "The solution shall integrate SAP with Salesforce CRM for customer and order data.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "Direction of data flow",
+      "Volume and frequency"
+    ]
+  },
+  {
+    "requirement_id": "RFP-003",
+    "section": "Integration",
+    "text": "The solution shall support integration with the supplier portal for purchase orders and delivery confirmations.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-004",
+    "section": "Integration",
+    "text": "The Bidder should describe how the third-party warehouse management system will be connected.",
+    "category": "Integration",
+    "priority": "Should",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "WMS product and available interfaces"
+    ]
+  },
+  {
+    "requirement_id": "RFP-005",
+    "section": "Integration",
+    "text": "Integration with the HR payroll system is required.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Scope of data exchanged",
+      "Protocol",
+      "Direction"
+    ]
+  },
+  {
+    "requirement_id": "RFP-006",
+    "section": "Integration",
+    "text": "The Bidder shall explain how existing SAP PI/PO interfaces will be handled during and after the migration.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "PI/PO version",
+      "Number of interfaces"
+    ]
+  },
+  {
+    "requirement_id": "RFP-007",
+    "section": "Integration",
+    "text": "The architecture shall support both synchronous and asynchronous integration patterns.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-008",
+    "section": "Integration",
+    "text": "The Bidder shall describe connectivity options (for example OData, SOAP, REST, IDoc) for each external application.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-009",
+    "section": "Integration",
+    "text": "Error handling and monitoring of integration flows shall be proposed.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-010",
+    "section": "Integration",
+    "text": "The solution should be scalable to handle future growth.",
+    "category": "Integration",
+    "priority": "Should",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Expected growth figures"
+    ]
+  },
+  {
+    "requirement_id": "RFP-011",
+    "section": "Integration",
+    "text": "Authentication and secure communication between SAP and external systems shall be described.",
+    "category": "Integration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-012",
+    "section": "Integration",
+    "text": "The Bidder may propose automation to speed up the creation of integration content.",
+    "category": "Integration",
+    "priority": "Could",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-013",
+    "section": "Integration",
+    "text": "Reuse of existing interfaces should be considered where possible.",
+    "category": "Integration",
+    "priority": "Should",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Which interfaces are reusable"
+    ]
+  },
+  {
+    "requirement_id": "RFP-014",
+    "section": "Migration",
+    "text": "The Bidder shall propose an approach for migrating from SAP ECC 6.0 to SAP S/4HANA.",
+    "category": "Migration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-015",
+    "section": "Migration",
+    "text": "The Bidder shall describe the options considered (for example system conversion, new implementation, selective data transition) and the criteria for choosing between them.",
+    "category": "Migration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-016",
+    "section": "Migration",
+    "text": "A readiness assessment of the current ECC landscape shall be included.",
+    "category": "Migration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-017",
+    "section": "Migration",
+    "text": "The Bidder shall list SAP Simplification Items expected to affect ABC Manufacturing.",
+    "category": "Migration",
+    "priority": "Must",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "ECC enhancement package level",
+      "Active business functions"
+    ]
+  },
+  {
+    "requirement_id": "RFP-018",
+    "section": "Migration",
+    "text": "The approach should follow Clean Core principles.",
+    "category": "Migration",
+    "priority": "Should",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Customer definition of Clean Core"
+    ]
+  },
+  {
+    "requirement_id": "RFP-019",
+    "section": "Migration",
+    "text": "The migration shall minimise business downtime.",
+    "category": "Migration",
+    "priority": "Must",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Acceptable downtime window"
+    ]
+  },
+  {
+    "requirement_id": "RFP-020",
+    "section": "Migration",
+    "text": "Sizing of the target SAP S/4HANA system should be addressed.",
+    "category": "Migration",
+    "priority": "Should",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "Current database size",
+      "Growth assumptions"
+    ]
+  },
+  {
+    "requirement_id": "RFP-021",
+    "section": "Migration",
+    "text": "The Bidder shall address Business Partner and Customer/Vendor Integration (CVI) conversion.",
+    "category": "Migration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-022",
+    "section": "Migration",
+    "text": "The target deployment model (on-premise, private cloud or public cloud) should be recommended.",
+    "category": "Migration",
+    "priority": "Should",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "Customer hosting preference"
+    ]
+  },
+  {
+    "requirement_id": "RFP-023",
+    "section": "Custom Code",
+    "text": "The Bidder shall describe how custom ABAP code will be analysed for S/4HANA compatibility.",
+    "category": "Custom Code",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-024",
+    "section": "Custom Code",
+    "text": "Obsolete custom code should be identified and retired before conversion.",
+    "category": "Custom Code",
+    "priority": "Should",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "Volume of custom code"
+    ]
+  },
+  {
+    "requirement_id": "RFP-025",
+    "section": "Custom Code",
+    "text": "Custom code that must remain shall be adapted in line with Clean Core extensibility guidance.",
+    "category": "Custom Code",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-026",
+    "section": "Custom Code",
+    "text": "Modifications to standard SAP objects must be assessed.",
+    "category": "Custom Code",
+    "priority": "Must",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "Number of modifications"
+    ]
+  },
+  {
+    "requirement_id": "RFP-027",
+    "section": "Data Migration",
+    "text": "The Bidder shall describe the approach for migrating master and transactional data.",
+    "category": "Data Migration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-028",
+    "section": "Data Migration",
+    "text": "Data quality checks and cleansing before migration should be proposed.",
+    "category": "Data Migration",
+    "priority": "Should",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-029",
+    "section": "Data Migration",
+    "text": "Historical data volume to be migrated should be minimised.",
+    "category": "Data Migration",
+    "priority": "Should",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Retention requirements"
+    ]
+  },
+  {
+    "requirement_id": "RFP-030",
+    "section": "Data Migration",
+    "text": "Data reconciliation between source and target shall be demonstrated.",
+    "category": "Data Migration",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-031",
+    "section": "Testing",
+    "text": "The Bidder shall provide a testing strategy covering unit, integration and user acceptance testing.",
+    "category": "Testing",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-032",
+    "section": "Testing",
+    "text": "Regression testing of integrations with external applications shall be included.",
+    "category": "Testing",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-033",
+    "section": "Testing",
+    "text": "Test automation should be considered.",
+    "category": "Testing",
+    "priority": "Should",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Scope of automation"
+    ]
+  },
+  {
+    "requirement_id": "RFP-034",
+    "section": "Testing",
+    "text": "Performance testing of the migrated system may be planned.",
+    "category": "Testing",
+    "priority": "Could",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "Performance targets"
+    ]
+  },
+  {
+    "requirement_id": "RFP-035",
+    "section": "Dependencies",
+    "text": "The Bidder shall list the dependencies and prerequisites for the migration and integration work.",
+    "category": "Dependencies",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-036",
+    "section": "Dependencies",
+    "text": "Dependencies on third-party vendors of external applications shall be identified.",
+    "category": "Dependencies",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-037",
+    "section": "Project",
+    "text": "The Bidder shall state assumptions made in the proposal.",
+    "category": "Project Expectations",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-038",
+    "section": "Project",
+    "text": "The Bidder should describe the project team structure and customer involvement expected.",
+    "category": "Project Expectations",
+    "priority": "Should",
+    "clarity": "Incomplete",
+    "missing_information": [
+      "Customer team availability"
+    ]
+  },
+  {
+    "requirement_id": "RFP-039",
+    "section": "Project",
+    "text": "The Bidder shall identify any IT Resonance accelerators or offerings relevant to the integration and migration scope and explain their suitability.",
+    "category": "Project Expectations",
+    "priority": "Must",
+    "clarity": "Clear",
+    "missing_information": []
+  },
+  {
+    "requirement_id": "RFP-040",
+    "section": "Project",
+    "text": "The go-live should happen as soon as feasible.",
+    "category": "Project Expectations",
+    "priority": "Should",
+    "clarity": "Unclear",
+    "missing_information": [
+      "Target go-live date"
+    ]
+  }
+]

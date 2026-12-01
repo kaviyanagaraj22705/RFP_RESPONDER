@@ -1,0 +1,13 @@
+streamlit
+pymupdf
+python-docx
+sqlalchemy
+numpy
+faiss-cpu
+sentence-transformers
+openai
+python-dotenv
+pydantic
+reportlab
+pytest
+sqlcipher3-wheels

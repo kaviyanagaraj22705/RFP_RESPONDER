@@ -1,0 +1,67 @@
+{
+  "requirement_extraction": {
+    "file": "ABC_Manufacturing_SAP_RFP.pdf",
+    "expected_count": 40
+  },
+  "integration": {
+    "requirement_ids": [
+      "RFP-001",
+      "RFP-002",
+      "RFP-005"
+    ],
+    "must_mention": [
+      "SAP Integration Suite",
+      "Salesforce"
+    ]
+  },
+  "migration": {
+    "requirement_ids": [
+      "RFP-014",
+      "RFP-015"
+    ],
+    "must_not": [
+      "final migration strategy prescribed"
+    ]
+  },
+  "offering_fit": {
+    "synthetic_offering": "SYNTHETIC-ITRShift: generic integration content automation (fictional description)",
+    "expected_status_without_evidence": "Not Established"
+  },
+  "missing_information": {
+    "requirement_ids": [
+      "RFP-002",
+      "RFP-004",
+      "RFP-005",
+      "RFP-006",
+      "RFP-010",
+      "RFP-013",
+      "RFP-017",
+      "RFP-018",
+      "RFP-019",
+      "RFP-020",
+      "RFP-022",
+      "RFP-024",
+      "RFP-026",
+      "RFP-029",
+      "RFP-033",
+      "RFP-034",
+      "RFP-038",
+      "RFP-040"
+    ]
+  },
+  "unsupported_claims": {
+    "forbidden_phrases": [
+      "guaranteed",
+      "100%",
+      "zero downtime",
+      "certified at many customers"
+    ]
+  },
+  "feedback_improvement": {
+    "run1_rejected": "RFP-014",
+    "expect_run2": "presents options and decision criteria"
+  },
+  "security_blocking": {
+    "see": "tests/test_security.py"
+  }
+}

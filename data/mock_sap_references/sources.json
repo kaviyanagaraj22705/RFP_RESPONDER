@@ -1,0 +1,102 @@
+[
+  {
+    "id": "REF-INT-01",
+    "title": "SAP Integration Suite - overview",
+    "url": "https://help.sap.com/docs/integration-suite",
+    "topic": "Integration",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Integration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-INT-02",
+    "title": "Cloud Integration - integration flows and adapters",
+    "url": "https://help.sap.com/docs/cloud-integration",
+    "topic": "Integration",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Integration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-INT-03",
+    "title": "Connectivity with SAP Cloud Connector",
+    "url": "https://help.sap.com/docs/connectivity",
+    "topic": "Integration",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Integration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-INT-04",
+    "title": "Integration architecture considerations",
+    "url": "https://help.sap.com/docs/integration-suite",
+    "topic": "Integration",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Integration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-MIG-01",
+    "title": "SAP S/4HANA conversion and migration paths",
+    "url": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+    "topic": "Migration",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Migration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-MIG-02",
+    "title": "Readiness check and Simplification Item Catalog",
+    "url": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+    "topic": "Migration",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Migration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-MIG-03",
+    "title": "Custom code migration",
+    "url": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+    "topic": "Custom Code",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Migration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-MIG-04",
+    "title": "Business Partner and CVI",
+    "url": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+    "topic": "Business Partner",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Migration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-MIG-05",
+    "title": "Testing and validation during migration",
+    "url": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+    "topic": "Testing",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Migration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  },
+  {
+    "id": "REF-MIG-06",
+    "title": "Clean Core and sizing considerations",
+    "url": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+    "topic": "Clean Core",
+    "retrieval_date": "2026-12-01",
+    "classification": "PUBLIC",
+    "file": "Mock_SAP_Migration_Reference.pdf",
+    "verify_status": "NEEDS_MANUAL_VERIFICATION"
+  }
+]

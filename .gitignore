@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# CONFIDENTIAL company data (never commit)
+private_data/
+data/company_documents/
+storage/
+exports/
+uploads/
+extracted_text/
+confidential_metadata/
+*.db
+*.sqlite
+*.sqlite3
+*.faiss
+*.index
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# bundled model weights (large; distribute separately)
+models/

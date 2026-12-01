@@ -1,0 +1,24 @@
+[
+  {
+    "section": "offering_fit",
+    "requirement_id": "RFP-039",
+    "decision": "ACCEPT",
+    "reason": "Fit statement is cautious and says Not Established when evidence is missing.",
+    "classification": "MOCK"
+  },
+  {
+    "section": "offering_fit",
+    "requirement_id": "RFP-012",
+    "decision": "EDIT",
+    "reason": "Relevant was overstated; show the missing evidence and ask for consultant review.",
+    "edited_answer": "Partially Relevant: supporting evidence covers part of the requirement; remaining evidence gaps are listed and consultant review is requested.",
+    "classification": "MOCK"
+  },
+  {
+    "section": "offering_fit",
+    "requirement_id": "RFP-014",
+    "decision": "REJECT",
+    "reason": "Marked fit as Relevant from a single weak match; be cautious and state what evidence is missing.",
+    "classification": "MOCK"
+  }
+]
